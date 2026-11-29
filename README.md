@@ -17,8 +17,8 @@
 | Repo | Deskripsi |
 |------|-----------|
 | [airing-go](https://github.com/G-A-S-UNIVERSE/airing-go) | Bot NOC ISP — ZTE OLT, Zabbix, MikroTik (Go) |
-| [fiberdoctor](https://github.com/gas-gatrapurna/fiberdoctor) | Diagnostik fiber optik otomatis (Go) |
-| [fiber-route-kml](https://github.com/gas-gatrapurna/fiber-route-kml) | KML route planner jaringan FTTH |
+| [fiberdoctor](https://github.com/G-A-S-UNIVERSE/fiberdoctor) | Diagnostik fiber optik otomatis (Go) |
+| [fiber-route-kml](https://github.com/G-A-S-UNIVERSE/fiber-route-kml) | KML route planner jaringan FTTH |
 | [airing](https://github.com/G-A-S-UNIVERSE/airing) | Bot AiRing generasi pertama (Node.js) |
 
 ---
